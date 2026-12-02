@@ -2,11 +2,13 @@
 
 # Rodrigo Campos
 
-## Engineering Executive | Digital Infrastructure Modernization | Systems Integration | Complex Program & Portfolio Leadership | Telecommunications | Artificial Intelligence
+**Engineering & Technology Leadership**
 
-**Program Management | Portfolio Governance | PMO | Telecom Architecture | Cloud | SaaS | Digital & AI Transformation**
+Digital Infrastructure Modernization · Telecommunications · Systems Integration · Program & Portfolio Management
 
-MBA | MSc | PMP | PMI-ACP | PSM I
+PMP · PMI-ACP · PSM I
+
+[Case Studies](#selected-executive-portfolio) · [Governance](#pmo--portfolio-governance) · [Applied AI](#ai-enabled-delivery--agentic-systems) · [Technical Leadership](#technical-leadership--knowledge-transfer) · [Contact](#contact)
 
 Senior technology and transformation leader with 20+ years of experience delivering complex, multi-country programs across telecommunications, IT, cloud, SaaS, digital transformation, and post-sales environments in Latin America.
 
@@ -66,8 +68,6 @@ The executive case studies describe professional engagements. The AI agent is a 
 - KPI and OKR Frameworks
 - Cross-Functional Team Leadership
 - Agile, Scrum and Hybrid Delivery
-- AI-enabled Program Management
-- Automation and Agentic AI
 
 ---
 
@@ -130,9 +130,9 @@ Practical governance models designed to improve execution visibility, accountabi
 
 ## AI-Enabled Delivery & Agentic Systems
 
-Applied AI, automation, and agentic workflows for technology leadership and program execution.
+Areas of ongoing study and technical experimentation in applied AI, automation, and agentic workflows for technology leadership and program execution.
 
-**Current areas of application:**
+**Use cases under exploration:**
 - Automated project reporting
 - Risk and issue analysis
 - Knowledge management
