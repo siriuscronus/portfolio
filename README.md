@@ -16,6 +16,19 @@ I combine program leadership with deep telecommunications and engineering experi
 
 ---
 
+
+## Portfolio Navigation
+
+| Explore | Evidence |
+|---|---|
+| [Executive Case Studies](./case-studies/README.md) | Program scale, leadership responsibilities and delivery context |
+| [Governance Frameworks](./frameworks/README.md) | Portfolio governance, RAID, stage gates and executive reporting |
+| [AI-Enabled Delivery](./ai-enabled-delivery/README.md) | Applied AI use cases and governance considerations |
+| [Technical Leadership](./technical-leadership/README.md) | Engineering expertise and knowledge transfer |
+| [Sales & Inventory AI Agent](https://github.com/siriuscronus/sales-inventory-ai-agent) | Academic prototype combining business tools, RAG, an LLM and MCP |
+
+The executive case studies describe professional engagements. The AI agent is a separate academic demonstration using fictional data, not a production deployment. Portfolio values describe program scope rather than revenue or realized savings.
+
 ## Executive Snapshot
 
 | Area | Experience |
