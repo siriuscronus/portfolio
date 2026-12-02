@@ -8,7 +8,7 @@ Digital Infrastructure Modernization · Telecommunications · Systems Integratio
 
 PMP · PMI-ACP · PSM I
 
-[Case Studies](#selected-executive-portfolio) · [Governance](#pmo--portfolio-governance) · [Applied AI](#ai-enabled-delivery--agentic-systems) · [Technical Leadership](#technical-leadership--knowledge-transfer) · [Contact](#contact)
+[Case Studies](#selected-executive-portfolio) · [Governance](#pmo--portfolio-governance) · [Applied AI](#ai-enabled-delivery--agentic-systems) · [Technical Leadership](#technical-leadership--knowledge-transfer) · [Private Initiatives](#private-technology--innovation-initiatives) · [Contact](#contact)
 
 Senior technology and transformation leader with 20+ years of experience delivering complex, multi-country programs across telecommunications, IT, cloud, SaaS, digital transformation, and post-sales environments in Latin America.
 
@@ -101,11 +101,26 @@ Post-sales leadership for enterprise SaaS solutions across Latin America, coordi
 
 ### 5. WaveNexus Technology Product Program
 
-Product and technical program leadership for a microwave network planning and engineering platform integrating RF, propagation, GIS, terrain, synchronization, transport, reporting, licensing, enterprise capabilities, and AI-assisted development.
+Strategic Engineering & Technology Development.
 
 [View case study](./case-studies/wavenexus-program.md)
 
 [View all Executive Case Studies](./case-studies/README.md)
+
+---
+
+## Private Technology & Innovation Initiatives
+
+Selected private technology initiatives, presented at a strategic level.
+
+| Initiative | Strategic focus |
+| --- | --- |
+| 📡 **WaveNexus** | Strategic Engineering & Technology Development |
+| ◈ **Wysora** | Digital Product Innovation |
+| 🌐 **Network AI Agent** | Applied AI & Digital Infrastructure |
+| ⚙️ **SiriusCronus AI Agent** | Intelligent Automation & Agentic Systems |
+
+> 🔒 Technical specifications, source code and internal documentation for these private repositories are not publicly disclosed here.
 
 ---
 
